@@ -1,0 +1,1 @@
+{"version":3,"file":"product.models.d.ts","sourceRoot":"","sources":["../../src/models/product.models.ts"],"names":[],"mappings":"AAEA,MAAM,WAAW,OAAO;IACtB,EAAE,EAAE,MAAM,CAAC;IACX,IAAI,EAAE,MAAM,CAAC;IACb,WAAW,EAAE,MAAM,GAAG,IAAI,CAAC;IAC3B,aAAa,EAAE,MAAM,CAAC;CACvB;AAED,eAAO,MAAM,cAAc,QAAa,OAAO,CAAC,OAAO,EAAE,CAIxD,CAAC"}
